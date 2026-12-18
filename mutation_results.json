@@ -1,0 +1,101 @@
+[
+  {
+    "mutation": "authorization",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 1.14s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "18 failed, 263 deselected in 1.72s"
+    }
+  },
+  {
+    "mutation": "internal_note",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 0.93s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "15 failed, 266 deselected in 1.41s"
+    }
+  },
+  {
+    "mutation": "notice_comparison",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 0.96s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "2 failed, 1 passed, 278 deselected in 0.92s"
+    }
+  },
+  {
+    "mutation": "older_policy",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 1.42s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "2 failed, 6 passed, 273 deselected in 1.41s"
+    }
+  },
+  {
+    "mutation": "mentor_conflicts",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 1.16s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "3 failed, 2 passed, 277 deselected in 1.16s"
+    }
+  },
+  {
+    "mutation": "deduplication",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 0.85s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 14 passed, 267 deselected in 3.76s"
+    }
+  },
+  {
+    "mutation": "exclusive_progress",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 0.96s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "2 failed, 1 passed, 279 deselected in 0.88s"
+    }
+  },
+  {
+    "mutation": "no_logging",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 1.11s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 281 deselected in 1.13s"
+    }
+  },
+  {
+    "mutation": "reset_sessions",
+    "test_api.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 37 deselected in 1.06s"
+    },
+    "test_adversarial.py": {
+      "exit_code": 1,
+      "summary": "1 failed, 281 deselected in 0.91s"
+    }
+  }
+]
